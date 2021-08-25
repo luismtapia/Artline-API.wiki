@@ -1,9 +1,11 @@
+# Fase 2 - Módulo 2 | Backend Fundamentals Santander 2021 | Equipo 10
+
 Welcome to the bedu-team10-arte wiki!
 
-### Equipo 10
+### Integrantes
 
-* Anahi ..
-* Steffania ...
-* Magda ...
-* Edgar ...
-* Luis Manuel Tapia Bautista
+* Delia Anahí Venegas Amador :woman:
+* Estefanía Cervantes Lara :woman:
+* Magda Lucia Hernández Solis :woman:
+* Edgar Hernández Luna :man:
+* Luis Manuel Tapia Bautista :man:
