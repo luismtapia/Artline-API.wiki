@@ -1,9 +1,0 @@
-Welcome to the bedu-team10-arte wiki!
-
-### Equipo 10
-
-* Anahi ..
-* Steffania ...
-* Magda ...
-* Edgar ...
-* Luis Manuel Tapia Bautista
