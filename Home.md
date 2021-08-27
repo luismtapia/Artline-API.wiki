@@ -1,6 +1,7 @@
 # Fase 2 - Módulo 2 | Backend Fundamentals Santander 2021 | Equipo 10
 
-Welcome to the bedu-team10-arte wiki!
+<p align="center"> Welcome to the <h1 align="center">Artline</h1> </p>
+
 
 ### Integrantes
 
