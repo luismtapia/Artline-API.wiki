@@ -28,7 +28,7 @@ _Definan los requerimientos del proyecto, así como su estructura, es decir, res
 - ¿Qué funcionalidades tiene cada entidad?
 
 
-_Utilicen historias de usuario para ayudarte a responder las preguntas del inciso anterior._
+_Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario) para ayudarte a responder las preguntas del inciso anterior._
 
 _Definan en JavaScript las clases que representen cada entidad de su proyecto._
 
