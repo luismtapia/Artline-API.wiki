@@ -9,21 +9,22 @@ _Definan los requerimientos del proyecto, así como su estructura, es decir, res
 
 
 - ¿Qué tipos de usuario tendrá nuestro sistema?
-   * Moderador y Artista
+   * Moderador(admin) y Artista
 
 - ¿Qué acciones puede realizar cada usuario?
    * Como moderador/admin quiero tener permisos para activar, desactivar o eliminar una cuenta de artista.
-   * Como artista quiero registrarme en la plataforma art... para tener acceso a llenar/modificar mi biografía y eliminar mi cuenta.
+   * Como artista quiero registrarme en la plataforma Artline para tener acceso a llenar/modificar mi biografía y eliminar mi cuenta.
 
 - ¿Qué información se necesita?
-   * Como artista quiero ingresar mis datos personales en mi perfil de la plataforma art.. para describir mis intereses, etc...
+   * Como artista quiero ingresar mis datos personales en mi perfil de la plataforma Artline para describir mis intereses, etc...
 
 - ¿Cuáles son las principales entidades?
-    * usuarios(artistas), roles, 
+    * usuarios(artistas), roles, post-arte-imagen
 
 - ¿Qué características tiene cada entidad?
-    * Como artista quiero tener mi nombre, usuario, contraseña, ...
-    * Rol admin y usuario
+    * Usuario: nombre, apellidos, username, contraseña, seguidores, ...
+    * Rol: admin y usuario
+    * Post: imagen, comentarios, likes ...
 
 - ¿Qué funcionalidades tiene cada entidad?
 
