@@ -40,9 +40,8 @@
 ├───package-lock.json
 └───package.json
 ```
-1. Instalación de dependencias <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/npm.svg" style="color: #FFFFFF" />
+1. Instalación de dependencias <img height="16" width="16" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/npm.svg" />
 
-<span style="color:blue">some *This is Blue italic.* text</span>
 
 - Instalar las dependencias `express` y `body-parser` con el comando `npm i express body-parser`
 - Instalar la dependencia `nodemon` de manera global con el comando `npm i -g nodemon`
