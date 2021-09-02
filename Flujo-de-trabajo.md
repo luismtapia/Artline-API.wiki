@@ -11,7 +11,6 @@
 
 1. 
 
-
 1. Estructura de carpetas en vista árbol
 
 ```bash
@@ -41,6 +40,14 @@
 ├───package-lock.json
 └───package.json
 ```
+1. Instalación de dependencias 
+- Instalar las dependencias `express` y `body-parser` con el comando `npm i express body-parser`
+- Instalar la dependencia `nodemon` de manera global con el comando `npm i -g nodemon`
 
+1. Creación de scripts 
+- Para desarrollo `"dev": "nodemon ./app.js"`
+- Para producción `"start": "node ./app.js"`
 
+1. Creación de app.js 
 
+_Que se encargará de contener el código principal para levantar el servidor con express_
