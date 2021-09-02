@@ -38,6 +38,7 @@ _Definan los requerimientos del proyecto, así como su estructura, es decir, res
 
 _Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario) para ayudarte a responder las preguntas del inciso anterior._
 
+Artistas
    1. Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros y subir mis obras.
    1. Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él
    1. Como artista quiero poder comentar en las publicaciones para expresar mi opinión
@@ -47,6 +48,13 @@ _Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wi
    1. Como artista quiero poder desactivar mi cuenta si estoy inconforme con ella para poder reactivarla en el futuro si así lo deseo.
    1. Como artista quiero poder eliminar mi cuenta si estoy inconforme con ella para no volver a activarla nunca más.
    1. Como artista quiero poder descubrir artistas nuevos para seguirlos y estar al tanto de sus creaciones.
+
+Moderadores
+   1. Como moderador quiero poder activar las cuentas de los usuarios para que éstos puedan utilizarlas.
+   1. Como moderador quiero poder desactivar las cuentas de los usuarios para que éstos puedan volver a utilizarlas en el futuro si así lo desean.
+   1. Como moderador quiero poder eliminar las cuentas de los usuarios para que éstos no puedan volver a utilizarlas.
+   1. Como moderador quiero poder eliminar comentarios que considere negativos de los usuarios para que no aparezcan listados en las publicaciones.
+   1. Como moderador quiero poder activar las publicaciones que considere negativas de los usuarios para que no aparezcan listadas en la red social.
 
 
 
