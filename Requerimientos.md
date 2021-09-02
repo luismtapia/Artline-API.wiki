@@ -33,14 +33,20 @@ _Definan los requerimientos del proyecto, así como su estructura, es decir, res
     * Publicación: nombre, descripción, link (de imagen, video, audio o gif), comentarios, número de likes, número de compartidas, número de bookmarks.
 
 - ¿Qué funcionalidades tiene cada entidad?
-    * Artistas: publicar arte, comentar, dar likes, guardar publicaciones ajenas en sus bookmarks, crear/editar su biografía, desactivar su cuenta, eliminar su cuenta, seguir.
+    * Artistas: crear su cuenta,publicar arte, comentar, dar likes, guardar publicaciones ajenas en sus bookmarks, escribir/editar su biografía, desactivar su cuenta, eliminar su cuenta, seguir.
     * Moderador: puede activar, desactivar o eliminar una cuenta de artista. También puede eliminar comentarios o publicaciones que considere negativos.
 
 _Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario) para ayudarte a responder las preguntas del inciso anterior._
 
+   1. Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros y subir mis obras.
    1. Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él
-   1. Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros
-   1. Como artista quiero poder descubrir artistas nuevos para seguirlos y estar al tanto de sus creaciones
+   1. Como artista quiero poder comentar en las publicaciones para expresar mi opinión
+   1. Como artista quiero poder dar like a publicaciones para expresar mi agrado.
+   1. Como artista quiero poder guardar publicaciones ajenas en mis bookmarks para poder verlas de nuevo en el futuro.
+   1. Como artista quiero poder escribir y modificar el texto de mi biografía para que refleje quién soy.
+   1. Como artista quiero poder desactivar mi cuenta si estoy inconforme con ella para poder reactivarla en el futuro si así lo deseo.
+   1. Como artista quiero poder eliminar mi cuenta si estoy inconforme con ella para no volver a activarla nunca más.
+   1. Como artista quiero poder descubrir artistas nuevos para seguirlos y estar al tanto de sus creaciones.
 
 
 
