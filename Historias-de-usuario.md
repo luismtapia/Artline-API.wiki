@@ -1,22 +1,21 @@
-1. Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él
-1. Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros
-1. Como artista quiero poder comentar en las publicaciones de otros artistas para expresar mi opinión
-1. Como artista quiero poder descubrir artistas nuevos para seguirlos y estar al tanto de sus creaciones
-
 
 # **Artista**
-* Como artista quiero registrar una cuenta en la red social para Artistas.
-* Como artista quiero iniciar sesión en la red social para Artistas.
-* Como artista quiero crear mi biografía.
-* Como artista quiero editar mi biografía.
-* Como artista quiero visualizar mi biografía.
-* Como artista quiero cerrar sesión en la red social para Artistas.
-* Como artista quiero eliminar mi cuenta en la red social para Artistas.
+
+    Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros y subir mis obras.
+    Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él
+    Como artista quiero poder comentar en las publicaciones para expresar mi opinión
+    Como artista quiero poder dar like a publicaciones para expresar mi agrado.
+    Como artista quiero poder guardar publicaciones ajenas en mis bookmarks para poder verlas de nuevo en el futuro.
+    Como artista quiero poder escribir y modificar el texto de mi biografía para que refleje quién soy.
+    Como artista quiero poder desactivar mi cuenta si estoy inconforme con ella para poder reactivarla en el futuro si así lo deseo.
+    Como artista quiero poder eliminar mi cuenta si estoy inconforme con ella para no volver a activarla nunca más.
+    Como artista quiero poder descubrir artistas nuevos para seguirlos y estar al tanto de sus creaciones.
+
 
 # **Moderador**
-* Como moderador quiero iniciar sesión en la red social para Artistas.
-* Como moderador quiero cerrar sesión en la red social para Artistas.
-* Como moderador quiero visualizar las biografías de artistas.
-* Como moderador quiero eliminar cuentas de artistas.
-* Como moderador quiero activar cuentas en la red social para Artistas.
-* Como moderador quiero desactivar cuentas en la red social para Artistas.
+
+    Como moderador quiero poder activar las cuentas de los usuarios para que éstos puedan utilizarlas.
+    Como moderador quiero poder desactivar las cuentas de los usuarios para que éstos puedan volver a utilizarlas en el futuro si así lo desean.
+    Como moderador quiero poder eliminar las cuentas de los usuarios para que éstos no puedan volver a utilizarlas.
+    Como moderador quiero poder eliminar comentarios que considere negativos de los usuarios para que no aparezcan listados en las publicaciones.
+    Como moderador quiero poder activar las publicaciones que considere negativas de los usuarios para que no aparezcan listadas en la red social.
