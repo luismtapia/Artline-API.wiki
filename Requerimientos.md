@@ -36,7 +36,7 @@ _Definan los requerimientos del proyecto, así como su estructura, es decir, res
     * Artistas: crear su cuenta,publicar arte, comentar, dar likes, guardar publicaciones ajenas en sus bookmarks, escribir/editar su biografía, desactivar su cuenta, eliminar su cuenta, seguir.
     * Moderador: puede activar, desactivar o eliminar una cuenta de artista. También puede eliminar comentarios o publicaciones que considere negativos.
 
-_Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario) para ayudarte a responder las preguntas del inciso anterior.
+_ Utilicen [historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario) para ayudarte a responder las preguntas del inciso anterior.
 
 Artistas
    1. Como artista quiero poder hacer una cuenta en la plataforma para poder interactuar con otros y subir mis obras.
@@ -58,6 +58,6 @@ Moderadores
 
 
 
-_Definan en JavaScript las clases que representen cada entidad de su proyecto.
+_ Definan en JavaScript las clases que representen cada entidad de su proyecto.
 
 > Crear un repositorio en Git de su proyecto, en donde se debe de subir todo el código.
