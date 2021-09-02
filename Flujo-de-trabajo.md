@@ -2,7 +2,7 @@
 
 1. Definición de los Requerimientos del proyecto Artline
    1. [Historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario)
-   1. Casos de uso
+   1. [Casos de uso](https://github.com/14030598/bedu-team10-arte/blob/master/Casos_de_Uso.drawio)
    1. Mongodb (noSQL) para red social
 
 1. Definición de clases para bd
