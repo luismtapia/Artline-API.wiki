@@ -3,11 +3,13 @@
 1. Definición de los Requerimientos del proyecto Artline
    1. [Historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario)
    1. [Casos de uso](https://github.com/14030598/bedu-team10-arte/blob/master/Casos_de_Uso.drawio)
-   1. Mongodb (noSQL) para red social
+   1. Mongodb (noSQL) para guardar los datos
 
-1. Definición de clases para bd
-   - Usuario
-   - Imagen-post-arte     *
+1. Definición de entidades/clases
+   - Usuario artista
+   - Usuario moderador
+   - Usuario sin cuenta
+   - Publicación
 
 1. 
 
@@ -22,19 +24,19 @@
 │   └───connection.js
 ├───controllers/
 │   ├───usuarios.js
-│   └───post-arte.js  *
+│   └───publicaciones.js
 ├───models/
 │   ├───Usuario.js
+│   ├───Usuario_moderador.js
+│   ├───Usuario_sin_cuenta.js
 │   ├───otro
-│   ├───otro
-│   ├───otro
-│   └───Post-arte.js   *
+│   └───Publicacion.js
 ├───routes/
 │   ├───index.js
 │   ├───usuarios.js
 │   ├───otro
 │   ├───otro
-│   └───post-arte.js   *
+│   └───publicaciones.js
 ├───.gitignore
 ├───app.js
 ├───package-lock.json
@@ -50,6 +52,9 @@
 - Para desarrollo `"dev": "nodemon ./app.js"`
 - Para producción `"start": "node ./app.js"`
 
-1. Creación de app.js 
+1. Creación de archivos
 
+- app.js 
 _Que se encargará de contener el código principal para levantar el servidor con express_
+- .gitignore
+_Que se encargará de evitar subir las carpetas no indispensables a git_
