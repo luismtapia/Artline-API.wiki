@@ -3,8 +3,8 @@
 
     Como artista quiero registrarme en la red social Artline para formar parte de la comunidad artística. / Estefanía
     Como artista quiero editar mis datos en la red social Artline para actualizar mi información personal. / Estefanía
-    Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él
-    Como artista quiero poder comentar en las publicaciones para expresar mi opinión
+    Como artista quiero poder subir mi arte para que otros lo vean e interactúen con él / Luis Manuel
+    Como artista quiero poder comentar en las publicaciones para expresar mi opinión / Luis Manuel
     Como artista quiero poder dar like a publicaciones para expresar mi agrado.
     Como artista quiero poder guardar publicaciones ajenas en mis bookmarks para poder verlas de nuevo en el futuro.
     Como artista quiero poder escribir y modificar el texto de mi biografía para que refleje quién soy.
