@@ -11,7 +11,11 @@
    - Usuario sin cuenta
    - Publicación
 
-1. 
+1. Tecnologías a utilizar
+   - nodejs _con etiqueta_
+   - npm
+   - mongodb
+   - mongoose
 
 1. Estructura de carpetas en vista árbol
 
@@ -42,17 +46,17 @@
 ├───package-lock.json
 └───package.json
 ```
-1. Instalación de dependencias <img height="16" width="16" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/npm.svg" />
+5. Instalación de dependencias <img height="16" width="16" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/npm.svg" />
 
 
 - Instalar las dependencias `express` y `body-parser` con el comando `npm i express body-parser`
 - Instalar la dependencia `nodemon` de manera global con el comando `npm i -g nodemon`
 
-1. Creación de scripts 
+6. Creación de scripts 
 - Para desarrollo `"dev": "nodemon ./app.js"`
 - Para producción `"start": "node ./app.js"`
 
-1. Creación de archivos
+7. Creación de archivos
 
 - app.js 
 _Que se encargará de contener el código principal para levantar el servidor con express_
