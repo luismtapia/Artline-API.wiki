@@ -1,5 +1,5 @@
 
-# **Artista**
+# **Usuario / Artista**
 
     Como artista quiero registrarme en la red social Artline para formar parte de la comunidad artística. / Estefanía
     Como artista quiero editar mis datos en la red social Artline para actualizar mi información personal. / Estefanía
