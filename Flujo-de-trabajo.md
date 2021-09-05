@@ -6,9 +6,7 @@
    1. Mongodb (noSQL) para guardar los datos
 
 1. Definición de entidades/clases
-   - Usuario artista
-   - Usuario moderador
-   - Usuario sin cuenta
+   - Usuario
    - Publicación
 
 1. Tecnologías a utilizar
@@ -27,20 +25,20 @@
     │   ├───database.js
     │   └───connection.js
     ├───controllers/
-    │   ├───usuarios.js
-    │   └───publicaciones.js
+    │   ├───publocaciones.js
+    │   └───usiarios.js
     ├───models/
-    │   ├───Usuario.js
-    │   ├───Usuario_moderador.js
-    │   ├───Usuario_sin_cuenta.js
-    │   ├───otro
-    │   └───Publicacion.js
+    │   ├───otro.js
+    │   ├───otro.js
+    │   ├───otro.js
+    │   ├───Publicacion.js
+    │   └───Usuario.js
     ├───routes/
     │   ├───index.js
-    │   ├───usuarios.js
     │   ├───otro
     │   ├───otro
-    │   └───publicaciones.js
+    │   ├───publicaciones.js
+    │   └───usuarios.js
     ├───.gitignore
     ├───app.js
     ├───package-lock.json
