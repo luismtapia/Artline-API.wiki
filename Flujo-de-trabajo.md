@@ -25,7 +25,7 @@
     │   ├───database.js
     │   └───connection.js
     ├───controllers/
-    │   ├───publocaciones.js
+    │   ├───publicaciones.js
     │   └───usiarios.js
     ├───models/
     │   ├───otro.js
