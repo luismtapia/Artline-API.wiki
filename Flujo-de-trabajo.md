@@ -3,16 +3,17 @@
 1. Definición de los Requerimientos del proyecto Artline
    1. [Historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario)
    1. [Casos de uso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/diagramaCasosUso.png)
-   1. Mongodb (noSQL) para guardar los datos
+    ![casosdeuso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/diagramaCasosUso.png)
+
+   1. Mongodb (noSQL) para guardar los datos<img src="https://cdn.goconqr.com/uploads/slide_property/image/269077/desktop_ac51429c-a01c-48ec-9013-a41fc9eea71e.png" alt="Logo artline" width="32px" height="32px">
+
 
 1. Definición de entidades/clases
    - Usuario
    - Publicación
 
 1. Tecnologías a utilizar
-   - nodejs _con etiqueta_
-   - npm
-   - mongodb
+   - nodejs
    - mongoose
 
 1. Estructura de carpetas en vista árbol
@@ -57,3 +58,6 @@
         _Que se encargará de contener el código principal para levantar el servidor con express_
     - .gitignore
         _Que se encargará de evitar subir las carpetas no indispensables a git_
+
+1. Uso
+    ![uso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/usage.gif)
