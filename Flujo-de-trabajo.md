@@ -3,9 +3,10 @@
 1. Definición de los Requerimientos del proyecto Artline
    1. [Historias de usuario](https://github.com/14030598/bedu-team10-arte/wiki/Historias-de-usuario)
    1. [Casos de uso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/diagramaCasosUso.png)
-    ![casosdeuso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/diagramaCasosUso.png)
+    <img src="https://github.com/14030598/bedu-team10-arte/blob/master/assets/diagramaCasosUso.png" alt="Logo artline" width="200px" height="200px">
 
-   1. Mongodb (noSQL) para guardar los datos<img src="https://cdn.goconqr.com/uploads/slide_property/image/269077/desktop_ac51429c-a01c-48ec-9013-a41fc9eea71e.png" alt="Logo artline" width="32px" height="32px">
+   1. Definición de entidades
+   1. Mongodb(noSQL) para guardar los datos
 
 
 1. Definición de entidades/clases
@@ -13,8 +14,13 @@
    - Publicación
 
 1. Tecnologías a utilizar
-   - nodejs
-   - mongoose
+   - git <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/git.svg" />
+   - github <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/github.svg" />
+   - nodejs <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/nodedotjs.svg" />
+   - npm <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/npm.svg" />
+   - mongodb <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/mongodb.svg" />
+   - express <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/express.svg" />
+   - mongoose <img height="32" width="32" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSq8GBXqC63Es-zG_cX5jzE4TyPI3TlxE_hg&usqp=CAU" />
 
 1. Estructura de carpetas en vista árbol
 
