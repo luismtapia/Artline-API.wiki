@@ -48,10 +48,13 @@
  
       `npm i express body-parser`
 
-    - Instalar la dependencia 
-`nodemon` de manera global con el comando 
+    - Instalar la dependencia `nodemon` de manera global con el comando 
 
       `npm i -g nodemon`
+
+    - Instalar `mongoose` con el comando 
+
+      `npm i mongoose`
 
 1. Creación de scripts 
     - Para desarrollo 
@@ -65,6 +68,9 @@
 1. Creación de archivos
     - `app.js` _Que se encargará de contener el código principal para levantar el servidor con express_
     - `.gitignore` _Que se encargará de evitar subir las carpetas no indispensables a git_
+
+1. Creación de cluster en Atlas para mongodb
+    -aqui va el proceso
 
 1. Uso
     ![uso](https://github.com/14030598/bedu-team10-arte/blob/master/assets/usage.gif)
