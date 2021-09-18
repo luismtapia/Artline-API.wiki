@@ -12,6 +12,8 @@
 1. Definición de entidades/clases
    - Usuario
    - Publicación
+   - Comentario
+   - Likes
 
 1. Tecnologías a utilizar
    - git <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/git.svg" />
@@ -29,13 +31,16 @@
     ├───config/
     │   └───config.js
     ├───controllers/
+    │   ├───comentarios.js
     │   ├───publicaciones.js
     │   └───usiarios.js
     ├───models/
+    │   ├───Comentario.js
     │   ├───Publicacion.js
     │   └───Usuario.js
     ├───routes/
     │   ├───index.js
+    │   ├───comentarios.js
     │   ├───publicaciones.js
     │   └───usuarios.js
     ├───.gitignore
