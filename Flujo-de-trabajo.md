@@ -61,6 +61,10 @@
 
       `npm i mongoose`
 
+    - Instalar las dependencias para seguridad `crypto jsonwebtoken passport jwt` con el comando 
+
+      `npm i crypto jsonwebtoken passport passport-local express-jwt mongoose-unique-validator`
+
 1. Creación de scripts 
     - Para desarrollo 
       
