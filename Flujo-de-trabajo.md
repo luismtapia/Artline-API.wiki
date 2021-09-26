@@ -13,7 +13,6 @@
    - Usuario
    - Publicación
    - Comentario
-   - Likes
 
 1. Tecnologías a utilizar
    - git <img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/git.svg" />
@@ -29,16 +28,19 @@
     ```bash
     /
     ├───config/
-    │   └───config.js
+    │   ├───index.js
+    │   ├───passport.js
+    │   └───variablesBD.js
     ├───controllers/
     │   ├───comentarios.js
     │   ├───publicaciones.js
-    │   └───usiarios.js
+    │   └───usuarios.js
     ├───models/
     │   ├───Comentario.js
     │   ├───Publicacion.js
     │   └───Usuario.js
     ├───routes/
+    │   ├───auth.js
     │   ├───index.js
     │   ├───comentarios.js
     │   ├───publicaciones.js
